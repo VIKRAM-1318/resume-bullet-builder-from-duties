@@ -1,0 +1,8 @@
+# Fictional sample input - invented for demonstration, not a real person.
+role: Customer support associate at a fictional online store
+target_role: Customer support specialist
+tools: Zendesk, Google Sheets, Slack
+duty: responsible for answered customer emails about orders and refunds | result: handled 40 tickets a day
+duty: helped with trained new team members on refund policy
+duty: updated the help-center articles when shipping rules changed | result: rewrote 12 articles
+duty: worked on prepared weekly reports of common customer complaints
